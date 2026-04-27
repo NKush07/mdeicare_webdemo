@@ -5,7 +5,7 @@ import { useRef } from 'react'
 import {
   Stethoscope, HeartPulse, Baby, Brain, Activity, ShieldCheck,
   Award, GraduationCap, CalendarCheck, Clock, Users, Star, ArrowRight,
-  Phone, Mail, MapPin, Download, Sparkles,
+  Phone, Mail, MapPin, Sparkles,
 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import Navbar from '@/components/medical/navbar'

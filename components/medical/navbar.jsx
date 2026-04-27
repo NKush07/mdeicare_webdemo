@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useTheme } from 'next-themes'
-import { Menu, X, Moon, Sun, Stethoscope, Download } from 'lucide-react'
+import { Menu, X, Moon, Sun, Stethoscope} from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 
@@ -120,9 +120,6 @@ export default function Navbar() {
                   {l.label}
                 </a>
               ))}
-              <a href="/api/download" className="py-3 px-3 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 font-medium flex items-center gap-2">
-                <Download className="h-4 w-4" /> Download Source Code
-              </a>
             </div>
           </motion.div>
         )}

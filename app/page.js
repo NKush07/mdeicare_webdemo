@@ -269,26 +269,6 @@ function Contact() {
   )
 }
 
-function DownloadCTA() {
-  return (
-    <section className="py-16 bg-slate-900 dark:bg-slate-950 relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-r from-blue-600/20 to-emerald-500/20" />
-      <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6 bg-gradient-to-r from-blue-600 to-emerald-600 rounded-3xl p-8 md:p-12 shadow-2xl">
-          <div className="text-white">
-            <h3 className="text-2xl md:text-3xl font-bold">Developer? Grab the source code.</h3>
-            <p className="mt-2 text-blue-50">This entire website is open — download the Next.js + Tailwind + Framer Motion source.</p>
-          </div>
-          <a href="/api/download">
-            <Button size="lg" className="h-12 px-7 bg-white text-blue-700 hover:bg-blue-50 text-base font-semibold shadow-xl">
-              <Download className="mr-2 h-5 w-5" /> Download Source Code
-            </Button>
-          </a>
-        </div>
-      </motion.div>
-    </section>
-  )
-}
 
 const App = () => {
   return (
@@ -299,7 +279,6 @@ const App = () => {
       <Services />
       <Testimonials />
       <Contact />
-      <DownloadCTA />
       <Footer />
       <WhatsAppButton />
     </main>
